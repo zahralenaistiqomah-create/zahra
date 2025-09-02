@@ -1,0 +1,332 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.text-primary {
+    color: rgb(147, 65, 162);
+}
+
+/* Root Class */
+
+.u-none{
+    text-decoration: none;
+}
+
+/* button */
+
+.btn {
+    display:inline-block;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    user-select: none;
+    border: solid transparent;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 0.375rem;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out border-color 0.15s ease-in-out box-shadow 0.15s ease-in-out;
+}
+
+.text-primary {
+    color:#fff;
+    background-color: rgb(51, 77, 169);
+    border-color: rgb(38, 38, 123);
+}
+
+.text-primary {
+    color:#fff;
+    background-color: rgb(197, 71, 136);
+    border-color: rgb(178, 118, 128);
+}
+
+.btn-primary:focus,
+.btn-primary.focus {
+    color:#fff;
+    background-color: rgb(193, 61, 105);
+    border-color: rgb(198, 64, 109);
+    box-shadow: 0 0 0 0.2rem rgba(38, 143, 255, 0.5);
+}
+
+.btn-primary:active,
+.btn-primary:active,
+.btn-primary:active:focus {
+    color:#fff;
+    background-color: #0056b3;
+    border-color: #0056b3;
+    box-shadow: 0 0 0 0.2rem rgba(38, 143, 255, 0.5);
+}
+
+.btn-primary.disabled,
+.btn-primary:disabled {
+    color:#fff;
+    background-color: rgb(21, 25, 66);
+    border-color: rgb(228, 91, 114);
+    opacity: 0.56;
+}
+/* button */
+
+.jarak-1 {
+    margin-bottom: 10px;
+}
+
+.mb-2 {
+    margin-bottom: 20px;
+}
+
+.bg-info-subtle {
+    background: #e42279;
+}
+
+.p-2 {
+    padding: 20px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* header */
+
+header {
+    background: rgb(46, 170, 227);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: #ec42fc;
+}
+
+header .logo {
+    margin-left: 40px;
+}
+
+header .logo span {
+    font-size: 24px;
+}
+
+header .menu ul {
+    display: flex;
+}
+
+header .menu ul li {
+    padding: 10px;
+    list-style: none;
+}
+
+header .menu ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #1a1a1a;
+
+}
+
+/* main */
+main {
+    min-height: 80vh;
+    background: #ca42a4;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main img {
+    margin-bottom: 10px;
+    border-radius: 50%;
+    border: 3px solid #e024bd;
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#about h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2. 5em;
+    color: #333;
+}
+
+#about .paragraf {
+    display: flex;
+    justify-content: space-evenly;
+    text-align: justify;
+    font-size: 18px;
+}
+
+#about .paragraf .bungkus {
+    max-width: 300px;
+}
+
+/* Porject */
+
+.projects{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding:50px 20px;
+}
+
+.projects h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    color:#333;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #F7EFE5;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    border: 2px solid #bf3b84;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 1.5em;
+    margin: 0 0 10px;
+}
+
+.card-content p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.6;
+}
+/*contact */
+
+#kontak {
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: black;
+    text-align: center;
+}
+
+.contact-form .input-group {
+    margin-bottom: 15px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 5px;
+    columns: black;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 1px solid #CCC;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: pink;
+    outline: none;
+}
+
+.contact-form textarea{
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #E2BFD9;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: bacground-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: pink;
+    color: white;
+}
+
+.contact-form button:active {
+    background-color: pink;
+}
+
+form{
+    padding: 1.5rem;
+    border-radius: 3px;
+    background-color:white;
+}
+
+#label{
+    font-weight: 500;
+}
+input,
+textarea{
+    width:100%;
+    margin-bottom: 1.5rem;
+    padding: .5rem;
+    border-radius: 3px;
+}
+
+#jumbotron {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    justify-content: center; 
+    text-align: center;     /* Center the text */
+    height: 100vh;          /* Full viewport height */
+}
+
+#jumbotron img {
+    display: block;        /* Makes the image behave like a block element */
+    margin-bottom: 20px;    /* Adds space between the image and text */
+}
+
+.jarak-1 {
+    margin-top: 20px;       /* Adds spacing above the name */
+}
